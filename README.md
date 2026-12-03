@@ -5,9 +5,8 @@
 ### A Dataset for Seven Layers of Human Interaction Understanding beyond Action Recognition
 
 [![Project page](https://img.shields.io/badge/project%20page-live-2ea44f)](https://ostadabbas.github.io/BEYOND/)
-[![Status](https://img.shields.io/badge/CVPR%202027-under%20review-blue)](#)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776ab)](#install)
-[![Dataset](https://img.shields.io/badge/dataset-released%20at%20camera--ready-lightgrey)](#data)
+[![Dataset](https://img.shields.io/badge/dataset-coming%20soon-lightgrey)](#data)
 
 **[Project page](https://ostadabbas.github.io/BEYOND/)** · **[Benchmark](#the-beyond-mistake-benchmark)** · **[Quick start](#quick-start)** · **[Scoring](#scoring)**
 
@@ -139,9 +138,9 @@ python bench/score_v5.py mk_v5.jsonl answers/*.jsonl --json results.json
 
 ## Data
 
-The dataset and the benchmark files are released by the camera-ready deadline. Until then the
+The dataset and the benchmark files are released soon. Until then the
 [project page](https://ostadabbas.github.io/BEYOND/) shows representative clips, the label types, and all aggregate statistics.
-Personal attributes are reported only in aggregate; faces are blurred in the material shown for review.
+Personal attributes are reported only in aggregate; faces are blurred in all material shown.
 
 ## Notes
 

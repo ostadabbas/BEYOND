@@ -91,12 +91,10 @@ flowchart LR
 
 ## Install
 
-Python 3.10+. The item builder, scorer, and sensor baseline need only `numpy` and `scikit-learn`; the model runners need
-`torch`, `transformers`, and `ffmpeg` on the path. Qwen3-Omni needs a GPU with about 141 GB (one H200); Qwen3-VL-8B runs on
-smaller cards at reduced frame counts.
+Python 3.10+. The item builders and the scorer use only the standard library. The sensor baseline needs `numpy` and `scikit-learn`; clip cutting and the hosted-model runners need `numpy`, `opencv-python`, and `ffmpeg` on the path; the open-weight runners need `torch` and `transformers`. Qwen3-Omni needs a GPU with about 141 GB (one H200); Qwen3-VL-8B runs on smaller cards at reduced frame counts.
 
 ```bash
-pip install numpy scikit-learn torch transformers
+pip install numpy scikit-learn opencv-python torch transformers
 ```
 
 ## Quick start
